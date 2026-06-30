@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SiteSage AI | Premium Production AI Website Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap](https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap)" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0f1d">
+</head>
+<body class="dark-theme">
+
+    <div id="toast-wrapper" class="toast-wrapper"></div>
+
+    <div class="glow-orb orb-primary"></div>
+    <div class="glow-orb orb-secondary"></div>
+
+    <header class="app-navbar">
+        <div class="nav-container">
+            <div class="app-brand-logo">
+                <span class="brand-gradient">SiteSage</span> <span class="ai-badge">AI</span>
+            </div>
+            <div class="nav-control-actions">
+                <a href="#dashboard-anchor" class="nav-anchor-link">Workspace</a>
+                <button id="theme-toggle-node" class="theme-toggle-btn" aria-label="Toggle Interface Lighting System">
+                    <svg class="sun-graphic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.22" x2="5.64" y2="17.78"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="moon-graphic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="viewport-wrapper">
+        <section class="platform-hero-workspace">
+            <div class="hero-center-context text-center">
+                <h1 class="hero-main-title">Instant AI-Powered <span class="text-gradient-flow">Technical Website Audits</span></h1>
+                <p class="hero-subtext-para">Enter any global web domain address to map deep optimization performance values, layout tag diagnostics, and advanced generative strategic recommendations instantly.</p>
+            </div>
+
+            <div class="glass-card layout-form-container">
+                <form id="sage-analyzer-form" class="analyzer-form-flex">
+                    <div class="input-field-wrapper">
+                        <span class="input-leading-icon">🌐</span>
+                        <input type="text" id="site-url-field" placeholder="Enter target website URL (e.g., example.com)" required autocomplete="off">
+                    </div>
+                    <button type="submit" id="submit-btn-node" class="primary-gradient-action-btn">
+                        <span class="btn-text-label">Run Technical Scan</span>
+                        <div class="spinner-loading-ring"></div>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="processing-loader-box" class="processing-loader-box hidden">
+            <div class="glass-card internal-spinner-pod text-center">
+                <div class="quantum-processing-ring"></div>
+                <h3 class="processing-title">Running Architectural Crawl Assertions</h3>
+                <p class="processing-subtext">Executing TLS cryptographic verification, querying PageSpeed performance categories, parsing meta elements, and deploying Gemini AI model calculations...</p>
+                <div class="meter-bar-container"><div id="meter-fill-line" class="meter-fill-line"></div></div>
+            </div>
+        </section>
+
+        <div id="dashboard-anchor"></div>
+        <section id="analytics-result-dashboard" class="analytics-result-dashboard hidden">
+            <div class="dashboard-header-control-strip">
+                <div>
+                    <h2 class="dashboard-workspace-title">Analysis Metrics Workspace</h2>
+                    <span id="domain-identity-badge" class="domain-identity-badge">targetsite.com</span>
+                </div>
+                <button id="pdf-download-action-trigger" class="secondary-glass-action-btn">
+                    <span>Download Official PDF Report</span>
+                </button>
+            </div>
+
+            <div class="score-cards-layout-grid">
+                <div class="glass-card circular-score-pod-item text-center">
+                    <div class="radial-svg-position-container">
+                        <svg class="radial-render-svg" viewBox="0 0 36 36">
+                            <path class="radial-track-line" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path id="radial-seo-fill" class="radial-fill-line line-variant-seo" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div id="display-seo-score-text" class="absolute-centered-score-label">0</div>
+                    </div>
+                    <h4>SEO Core Index</h4>
+                </div>
+
+                <div class="glass-card circular-score-pod-item text-center">
+                    <div class="radial-svg-position-container">
+                        <svg class="radial-render-svg" viewBox="0 0 36 36">
+                            <path class="radial-track-line" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path id="radial-perf-fill" class="radial-fill-line line-variant-perf" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div id="display-perf-score-text" class="absolute-centered-score-label">0</div>
+                    </div>
+                    <h4>Performance Factor</h4>
+                </div>
+
+                <div class="glass-card circular-score-pod-item text-center">
+                    <div class="radial-svg-position-container">
+                        <svg class="radial-render-svg" viewBox="0 0 36 36">
+                            <path class="radial-track-line" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path id="radial-access-fill" class="radial-fill-line line-variant-access" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div id="display-access-score-text" class="absolute-centered-score-label">0</div>
+                    </div>
+                    <h4>Accessibility Score</h4>
+                </div>
+
+                <div class="glass-card circular-score-pod-item text-center">
+                    <div class="radial-svg-position-container">
+                        <svg class="radial-render-svg" viewBox="0 0 36 36">
+                            <path class="radial-track-line" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path id="radial-sec-fill" class="radial-fill-line line-variant-sec" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        </svg>
+                        <div id="display-sec-score-text" class="absolute-centered-score-label">0</div>
+                    </div>
+                    <h4>Security Metrics</h4>
+                </div>
+            </div>
+
+            <div class="dashboard-split-columns-layout">
+                <div class="layout-stream-column">
+                    <div class="glass-card detailed-telemetry-specification-card">
+                        <h3 class="card-interior-heading">Engine Crawl Technical Specifications</h3>
+                        <hr class="card-title-separator">
+                        
+                        <div class="data-telemetry-row">
+                            <strong>Discovered Dom Tag Identification Title</strong>
+                            <p id="dom-telemetry-title" class="telemetry-variable-text">Scanning title element...</p>
+                        </div>
+
+                        <div class="data-telemetry-row">
+                            <strong>Meta Layout Description Content</strong>
+                            <p id="dom-telemetry-desc" class="telemetry-variable-text">Scanning description property mappings...</p>
+                        </div>
+
+                        <div class="telemetry-mini-pods-subgrid">
+                            <div class="mini-data-pod">
+                                <h5>H1 Elements</h5>
+                                <span id="telemetry-badge-h1" class="pod-highlight-number">0</span>
+                            </div>
+                            <div class="mini-data-pod">
+                                <h5>H2–H4 Tags</h5>
+                                <span id="telemetry-badge-h23" class="pod-highlight-number">0</span>
+                            </div>
+                            <div class="mini-data-pod">
+                                <h5>Total Images</h5>
+                                <span id="telemetry-badge-img" class="pod-highlight-number">0</span>
+                            </div>
+                            <div class="mini-data-pod">
+                                <h5>Internal Links</h5>
+                                <span id="telemetry-badge-links" class="pod-highlight-number">0</span>
+                            </div>
+                        </div>
+
+                        <div class="diagnostic-box-container">
+                            <h4 class="diagnostic-box-title">Cryptographic Certificate & WHOIS Logs</h4>
+                            <ul id="network-infrastructure-diagnostic-list" class="checklist-bullet-items">
+                                </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layout-stream-column">
+                    <div class="glass-card detailed-telemetry-specification-card ai-insights-themed-card">
+                        <div class="ai-header-wrapper">
+                            <h3 class="card-interior-heading">Gemini AI Structural Assessment</h3>
+                            <span class="ai-status-sparkle-pill">AI Engine Connected</span>
+                        </div>
+                        <hr class="card-title-separator">
+
+                        <div class="ai-summary-highlight-pod">
+                            <h4 class="ai-subheading-label-accent">Executive Synthesis</h4>
+                            <p id="ai-synthesis-summary-text" class="ai-summary-text-para">Analyzing domain structure context patterns...</p>
+                        </div>
+
+                        <div class="ai-bulleted-strategic-block">
+                            <h4 class="ai-subheading-label-accent">Strategic SEO Optimization Checklist</h4>
+                            <ul id="ai-bullet-list-seo-rec" class="ai-structured-bullet-items"></ul>
+                        </div>
+
+                        <div class="ai-bulleted-strategic-block">
+                            <h4 class="ai-subheading-label-accent">Core Performance Upgrades Recommendations</h4>
+                            <ul id="ai-bullet-list-perf-rec" class="ai-structured-bullet-items"></ul>
+                        </div>
+
+                        <div class="ai-bulleted-strategic-block">
+                            <div class="valuation-metric-strip">
+                                <div>
+                                    <span class="valuation-small-label">Estimated Structural Platform Run Rate</span>
+                                    <strong id="ai-valuation-output-badge" class="valuation-output-badge">$0.00 ARR</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-global-footer">
+        <div class="footer-container-flex">
+            <p>&copy; 2026 SiteSage AI Inc. Automated Website Engineering Diagnostics & Strategic AI Systems Infrastructure Suite.</p>
+            <div class="footer-meta-links-group">
+                <a href="#dashboard-anchor">Workspace Dashboard</a>
+                <a href="/health" target="_blank">Engine Health Check Checkpoint</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
